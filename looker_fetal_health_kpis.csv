@@ -1,0 +1,4 @@
+class_code,risk_label,triage_priority,total_cases,cohort_share_pct,avg_baseline_fhr,avg_abnormal_stv_pct,avg_abnormal_ltv_pct,prolonged_decel_per_1k,avg_histogram_variance
+1,Normal,Routine Monitoring,1646,77.9,132.0,42.5,5.1,0.05,17.6
+2,Suspect,Enhanced Surveillance,292,13.8,141.7,61.8,28.8,0.1,7.3
+3,Pathological,Immediate Obstetric Review,175,8.3,131.7,64.6,22.6,1.28,51.0
